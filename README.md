@@ -1,5 +1,51 @@
-# LiveContainer Extended
 
+# LiveContainer Extended
+[!IMPORTANT]
+JIT Configuration Update – LocalDev VPN Discontinued
+
+LocalDev VPN has been removed from the App Store. Until a new update of LiveContainer Extended is released, please follow the instructions below to configure an alternative JIT connection.
+
+Alternative JIT Setup
+
+Step 1. Change JIT Enabler
+
+Open LiveContainer Extended and navigate to:
+
+Settings → JIT Enabler → SideJITServer / JITStreamer 2.0
+
+Step 2. Install WireGuard
+
+Download WireGuard from the App Store:
+
+Download WireGuard
+
+Step 3. Download the Loopback configuration
+
+Download the configuration file:
+
+Download Loopback.conf
+
+Step 4. Import the configuration into WireGuard
+
+1. Open the WireGuard app.
+2. Tap the + button.
+3. Select Create From File or Archive.
+4. Locate and select the downloaded Loopback.conf file.
+5. Add the VPN profile.
+
+Once configured, select the imported Loopback VPN profile when using the alternative JIT setup.
+
+⸻
+
+Coming Soon
+
+The next updates are expected to bring several new features:
+
+* Pair In Device – On-device pairing support for iOS 27 and later.
+* Multitasking – Improved multitasking support.
+* More improvements – Additional features, optimizations and enhancements.
+
+Stay tuned for future releases!
 > An extended implementation of LiveContainer  
 > **Lead Developer:** [Nguyen Quang Dung](https://github.com/nquangdungg)
 
